@@ -1,0 +1,36 @@
+:root {
+  --bg: #ffffff;
+  --fg: #18181b;
+  --muted: #52525b;
+  --max-w: 720px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1.25rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+header,
+main,
+footer {
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+p {
+  color: var(--muted);
+}
